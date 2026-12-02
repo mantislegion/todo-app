@@ -80,6 +80,7 @@ public class TestApp extends JFrame { // Main class, the entry point of the prog
     }
 
     private void loadItems() {
+        // Check if the save file exists before attempting to read from it
         if (!Files.exists(saveFile)) {
             return;
         }
@@ -108,3 +109,11 @@ public class TestApp extends JFrame { // Main class, the entry point of the prog
         }
     }
 }
+
+//add line wrapping for long todos
+//add ability to edit todos
+//add ability to reorder todos
+//add ability to mark todos as completed
+//add ability to filter todos by completed or not completed
+//add ability to clear all completed todos
+//add ability to clear all todos
